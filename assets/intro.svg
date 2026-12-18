@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="346" viewBox="0 0 1080 346" role="img" aria-labelledby="title desc">
+  <title id="title">Louis · AI 时代探索官</title>
+  <desc id="desc">广州塔下，渡轮驶过落日中的珠江。片头交替打出 Building agents. 和 Editing with AI.</desc>
+  <style>
+    text { font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; fill: #fff6da }
+    .second { opacity: 0 }
+    .cursor { transform: translateX(288px) }
+    @media (prefers-reduced-motion: no-preference) {
+      #reveal { animation: type 5.4s steps(16) infinite }
+      .cursor { animation: caret 5.4s steps(16) infinite, blink .85s steps(1) infinite }
+      .first { animation: swap 10.8s steps(1) infinite }
+      .second { animation: swap 10.8s steps(1) -5.4s infinite }
+      .ferry { animation: cruise 48s linear -12s infinite }
+      .water { animation: sparkle 3s ease-in-out infinite alternate }
+      .birds { animation: soar 12s ease-in-out infinite alternate }
+      .head { animation: play 10.8s linear infinite }
+      .light { animation: pulse 2.4s ease-in-out infinite }
+    }
+    @keyframes type { 0%,50%,100% { transform: scaleX(1) } 64%,67% { transform: scaleX(0) } }
+    @keyframes caret { 0%,50%,100% { transform: translateX(288px) } 64%,67% { transform: translateX(0) } }
+    @keyframes blink { 60% { opacity: 0 } }
+    @keyframes swap { 0%,82% { opacity: 1 } 32%,81% { opacity: 0 } }
+    @keyframes cruise { from { transform: translateX(1140px) } to { transform: translateX(312px) } }
+    @keyframes sparkle { to { opacity: .46; transform: translateX(7px) } }
+    @keyframes soar { to { transform: translate(-42px, -12px) } }
+    @keyframes play { to { transform: translateX(902px) } }
+    @keyframes pulse { 50% { opacity: .48 } }
+  </style>
+  <defs>
+    <clipPath id="frame"><rect width="1080" height="346" rx="18"/></clipPath>
+    <clipPath id="typing"><rect id="reveal" y="-31" width="288" height="42"/></clipPath>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#10354a"/><stop offset=".34" stop-color="#367486"/>
+      <stop offset=".65" stop-color="#fc9061"/><stop offset="1" stop-color="#ffcf86"/>
+    </linearGradient>
+    <radialGradient id="haze" cx=".71" cy=".82" r=".47" gradientTransform="translate(0 -1.23) scale(1 2.5)">
+      <stop stop-color="#ffd07d"/><stop offset=".38" stop-color="#f9814c" stop-opacity=".91"/>
+      <stop offset="1" stop-color="#ff8b69" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shade">
+      <stop stop-color="#061b27"/><stop offset=".31" stop-color="#092333"/>
+      <stop offset=".42" stop-color="#0b2736" stop-opacity=".94"/><stop offset=".62" stop-color="#0d2234" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="river" x2="0" y2="1">
+      <stop stop-color="#547b80"/><stop offset=".28" stop-color="#255362"/>
+      <stop offset="1" stop-color="#081f2d"/>
+    </linearGradient>
+    <linearGradient id="glint">
+      <stop stop-color="#ff9e5a" stop-opacity="0"/><stop offset=".5" stop-color="#ffa457"/><stop offset="1" stop-color="#ff9e5a" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fff4bb"/><stop offset="1" stop-color="#ffbf65"/></linearGradient>
+    <pattern id="windows" width="7" height="8" patternUnits="userSpaceOnUse">
+      <path d="M1 1h2m-2 3h1" stroke="#ffca81" stroke-width="1.3" opacity=".63"/>
+    </pattern>
+    <pattern id="ticks" width="20" height="12" patternUnits="userSpaceOnUse" y="314">
+      <path d="M0 0v8m10-8v4" stroke="#d6fff4" stroke-width="1.5" opacity=".55"/>
+    </pattern>
+    <path id="gull" d="M0 0q7-1 11 6q2-7 10-8q-8 4-10 11Q7 3 0 0"/>
+    <path id="spark" d="M0-13Q1-1 11 0Q1 1 0 13Q-1 1-11 0Q-1-1 0-13"/>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1080" height="346" fill="#081e2b"/>
+    <rect width="1080" height="238" fill="url(#sky)"/>
+    <rect width="1080" height="238" fill="url(#haze)"/>
+    <circle cx="775" cy="151" r="86" fill="#ffbe68" opacity=".13"/>
+    <circle cx="775" cy="151" r="77" fill="url(#sun)"/>
+    <path fill="#ffbe8a" opacity=".53" d="M396 92l151-15 34 2 103-8-94 13-23-1zM887 93l80-11-24 7 137-10v4l-79 7-20-1zM505 119l104-6 34 1 72-3-86 6zM880 134l96-7-19 5 123-3v4z"/>
+    <path fill="#ffe4a3" opacity=".65" d="M642 134l76-4 20 1-20 2zM756 157l142-7-21 4 32 1zM711 168l51-2 14 2z"/>
+    <g fill="#193343" class="birds">
+      <use xlink:href="#gull" transform="translate(753 103) rotate(-12) scale(.93)"/>
+      <use xlink:href="#gull" transform="translate(714 89) rotate(12) scale(.62)"/>
+      <use xlink:href="#gull" transform="translate(791 88) rotate(-10) scale(.56)"/>
+      <use xlink:href="#gull" transform="translate(741 76) rotate(5) scale(.39)"/>
+    </g>
+
+    <!-- Layers on the far bank of the Pearl River. -->
+    <path fill="#c26b50" d="M415 185l114-26 42 20 31-5 31 9 22-1 26 12 33-10 30 8 28-8 12 2 24-9 36 5 76-31 45 18 36-17 22 5 57-16v99H415z"/>
+    <path fill="#90565a" d="M413 229v-54h75v-12h57v39h17v-24h14v-18h12v34h22v-45h12v30h10v9h27v-18h25v23h14v-28h13v47h10v-19h6v-3h10v12h10v-6h8v15h16v-13h15v-7h12v15h13v-20h12v-13h14v8h33v-26h19v11h9v10h19v-22h25v12h43v-26h13v57h40v-18h32v50z"/>
+    <path fill="#384757" d="M463 225v-65h39v49h7v-64h20v35h9v-46h15v14h6v63h7v-28h29v12h9v-56h8v-8h10v7h6v63h37v-9h20v16h13v-22h10v8h7v14h16v9h24v13H463z"/>
+    <path fill="#263c4b" d="M574 226l4-88 4-16 9-9 8 14 5 33 3 66zm58 0v-89l4-5v-15l4-4V98l15-8 8 4v15l4 3v19l4 5v90z"/>
+    <path fill="#fba360" opacity=".78" d="M591 113l8 14 5 33 3 66h-3l-4-66-3-29zm64-23l8 4v15l4 3v19l4 5v65l-6-50-4-38z"/>
+    <path fill="url(#windows)" d="M578 185l4-48 6-12v82h-10zm62-61l12-12v96h-12z"/>
+    <path fill="#1e3746" d="M878 228v-45h16v-30h14v-13l15-5v62h9v-32h13v-47l23-15v93h9v-49h9v-9h10v9h9v19h13v-45h17v24h18v-12h9v-13h18v108z"/>
+    <path fill="url(#windows)" d="M900 170h10v38h-10zm50-48l12-8v94h-12zm30 30h10v43h-10zm41-22h8v84h-8z"/>
+    <path d="M945 193v-75l23-15m-60 82v-45l15-5m96 33v-47h16" fill="none" stroke="#e78351" stroke-width="2"/>
+
+    <!-- Canton Tower, with a tapered core and a twisting outer lattice. -->
+    <g transform="translate(842 0)">
+      <path d="M0 24v60" stroke="#163140" stroke-width="2"/>
+      <path d="M-3 77v-26h6v26M-6 77V63H6v14" fill="#1a3340"/>
+      <circle cy="25" r="2" fill="#ff8855" class="light"/>
+      <path d="M-16 76Q3 145-28 224h55Q-1 145 16 76Z" fill="#102c3c"/>
+      <path d="M-15 78Q15 145-23 218M-8 78Q17 139-10 220M7 78Q-13 146 10 218M14 77Q-16 143 23 218M-27 222Q5 140 0 78M28 222Q-6 138 0 78" fill="none" stroke="#f18a53" stroke-width="1.35"/>
+      <path d="M-17 78Q3 145-28 221M16 78Q-2 145 28 221" stroke="#102838" fill="none" stroke-width="2"/>
+      <path d="M-14 87l28 8-23 8 20 9-19 11 17 11-18 11 18 12-21 10 25 12-31 11 39 15m-7-118l-28 8 23 8-20 9 19 11-17 11 18 11-18 12 21 10-25 12 31 11-39 15" fill="none" stroke="#e0ae80" stroke-width=".8"/>
+      <rect x="-17" y="72" width="34" height="8" rx="2" fill="#122939"/>
+      <path d="M-14 74h22m-20 8h22m-20 47h12" stroke="#faad65" stroke-width="1.7"/>
+    </g>
+    <path fill="#102d3b" d="M430 230v-29h47v-23h45v29h10v-7h23v9h26v-4h25v-20h27v27h12v-8h9v-12h28v21h6v-10h14v15h17v5h20v-4h13v5h19v-7h15v5h18v-8h16v-7h53v8h14v-16h30v5h12v-16h12v22h39v-4h42v-21h28v13h35v-33h25v66z"/>
+    <path d="M514 228h566M550 222l35-4h46l32 5h211l58-18h124l46 6" stroke="#122e3c" stroke-width="6" fill="none"/>
+    <path d="M583 220h335l85-18h77M564 229h516" stroke="#ffc67b" stroke-dasharray="2 6 4 2 1 4" stroke-width="2" fill="none"/>
+    <rect y="233" width="1080" height="76" fill="url(#river)"/>
+    <path fill="#112c3a" d="M410 233h229l-30 5h57l-4 5-72 3-22 8-158 14zm427 0h243v25l-179-10 55-4-79-4 23-2zm-20 3 16 32 8-3 17 5 6-34z"/>
+    <path d="M672 233h196l-30 7 10 2-12 4 27 4-37 3 42 7-52 5 10 7-33 5 10 9-40 5-20-11 9-4-38-7 24-6-56-6 38-6-28-5 22-4z" fill="url(#glint)" opacity=".97"/>
+    <path class="water" d="M695 236h41m-29 4h101m-65 4h57m-67 5h84m-108 2h32m15 4h43m-56 6h42m13 3h20m-64 2h42m-34 6h24m-17 7h9m-136-38h36m191-5h28m-10 4h44m-15 5h29m-68 7h7m-258 2h35" fill="none" stroke="#ffe091" stroke-width="2.3"/>
+    <path d="M430 269h182m-71-5h118m4 9h67m-125 5h80m40 13h85m44-23h76m-28 8h139m-66-12h71m-208 26h68" stroke="#568895" stroke-width="2" opacity=".65"/>
+    <g class="ferry" transform="translate(905 0)">
+      <path d="M-14 274h142l-47 4 18 2-70 1z" fill="#91c1b8" opacity=".5"/>
+      <path d="M-4 265h94l-6 10H7zM7 265l6-10h64l5 10zm14-10 7-6h35l7 6zM47 249v-8h2v8" fill="#081e2c"/>
+      <path d="M13 260h61m-46-8h35" stroke="#ffd27c" stroke-width="3" stroke-dasharray="5 2"/>
+      <path d="M0 268h87" stroke="#f67645" stroke-width="2"/>
+    </g>
+    <rect width="1080" height="308" fill="url(#shade)"/>
+
+    <g fill="#ff8551"><circle cx="67" cy="47" r="6" class="light"/><use xlink:href="#spark" transform="translate(428 90)"/><use xlink:href="#spark" transform="translate(446 72) scale(.51)"/></g>
+    <text x="82" y="53" font-size="18" font-weight="bold" letter-spacing="3">REC</text>
+    <!-- Louis in Yellowtail, by Brian J. Bonislawsky. Outlined for consistent rendering. -->
+    <g transform="translate(64 88) rotate(-4)" fill="#fff5d9">
+      <path transform="scale(0.079365) translate(150 1464)" d="M555 -125Q369 41 111 41Q-45 41 -112 -25Q-150 -61 -150 -152Q-150 -292 63 -333Q130 -346 224 -346Q318 -346 481 -311Q568 -408 688 -596Q809 -785 879 -887Q949 -989 1038 -1096Q1127 -1202 1224 -1288Q1421 -1464 1614 -1464Q1700 -1464 1738 -1420Q1776 -1377 1776 -1318Q1776 -1258 1722 -1179Q1667 -1100 1596 -1039Q1524 -978 1454 -936Q1385 -893 1345 -893Q1305 -893 1276 -927Q1247 -961 1247 -992Q1247 -1024 1256 -1036Q1264 -1049 1273 -1049Q1282 -1049 1284 -1038Q1316 -1048 1386 -1100Q1457 -1153 1515 -1210Q1573 -1267 1573 -1282Q1573 -1296 1556 -1296Q1538 -1296 1508 -1284Q1478 -1272 1428 -1234Q1378 -1197 1320 -1138Q1180 -998 1008 -741Q968 -683 895 -572Q746 -347 682 -264Q1195 -129 1415 -129Q1517 -129 1558 -155Q1573 -164 1578 -164Q1583 -164 1583 -156Q1583 -148 1574 -132Q1565 -116 1530 -64Q1494 -12 1477 -2Q1428 27 1310 27Q1193 27 1086 10Q980 -7 915 -24Q850 -40 722 -77Q595 -114 555 -125ZM190 -186Q59 -186 59 -155Q59 -143 82 -134Q104 -125 135 -125Q232 -125 322 -176Q245 -186 190 -186ZM1794 -678Q1957 -809 2080 -809Q2135 -809 2163 -782Q2173 -773 2173 -766V-760Q2187 -762 2217 -762Q2247 -762 2278 -735Q2310 -708 2310 -652Q2310 -597 2271 -508Q2232 -420 2164 -328Q2096 -237 2014 -156Q1933 -76 1838 -24Q1744 27 1667 27Q1590 27 1544 -22Q1497 -70 1497 -156Q1497 -243 1540 -348Q1582 -453 1649 -534Q1716 -614 1794 -678ZM2116 -629H2109Q2074 -629 2074 -680Q2001 -656 1921 -596Q1841 -536 1778 -454Q1650 -290 1648 -177Q1648 -121 1689 -121Q1730 -121 1811 -175Q1892 -229 1972 -329Q2051 -429 2090 -502Q2130 -576 2130 -602Q2130 -629 2116 -629ZM3135 -314Q3154 -314 3158 -285Q3162 -256 3162 -225Q3162 -194 3156 -182Q3127 -126 3029 -46Q2931 35 2843 35Q2789 35 2743 2Q2697 -30 2697 -111Q2697 -192 2740 -270Q2492 41 2351 41Q2295 41 2260 1Q2226 -39 2226 -82Q2226 -124 2238 -170Q2250 -215 2264 -251Q2277 -287 2304 -340Q2330 -393 2343 -417Q2356 -441 2384 -490Q2413 -538 2460 -620Q2506 -702 2536 -742Q2567 -781 2596 -782Q2625 -782 2647 -758Q2669 -734 2669 -719Q2669 -704 2602 -584Q2404 -226 2404 -167Q2404 -152 2415 -152Q2463 -152 2654 -360Q2845 -568 2875 -626Q2905 -685 2934 -725Q2962 -765 2976 -774Q3019 -802 3087 -804Q3098 -804 3104 -803Q3110 -802 3118 -786Q3126 -770 3126 -761Q3117 -733 3046 -612Q2976 -491 2968 -475Q2850 -231 2850 -157Q2850 -115 2882 -115Q2940 -123 3022 -208Q3052 -239 3082 -271Q3111 -303 3118 -308Q3125 -314 3135 -314ZM3749 -1098Q3749 -1041 3696 -984Q3643 -926 3586 -926Q3528 -926 3528 -986Q3528 -1046 3578 -1100Q3629 -1155 3690 -1155Q3717 -1155 3733 -1140Q3749 -1125 3749 -1098ZM3587 -225Q3587 -195 3581 -182Q3532 -82 3425 -20Q3318 41 3239 41Q3160 41 3103 -12Q3046 -65 3046 -120Q3046 -175 3101 -280Q3156 -385 3211 -474Q3266 -563 3266 -570Q3266 -578 3246 -600Q3225 -622 3225 -632Q3225 -643 3266 -688Q3308 -732 3368 -776Q3427 -819 3458 -819Q3490 -819 3515 -791Q3540 -763 3540 -740Q3540 -717 3302 -307Q3299 -301 3286 -280Q3272 -260 3264 -246Q3257 -233 3247 -214Q3227 -174 3227 -147Q3227 -113 3273 -113Q3319 -113 3368 -144Q3418 -176 3454 -214Q3548 -315 3561 -315Q3587 -315 3587 -225ZM3623 -200 3622 -184Q3622 -159 3641 -141Q3660 -123 3676 -123Q3796 -123 3888 -159Q3981 -195 3981 -231Q3981 -248 3948 -260Q3914 -273 3834 -292Q3755 -310 3719 -320Q3683 -331 3662 -340Q3641 -349 3619 -365Q3572 -398 3572 -464Q3572 -529 3620 -594Q3669 -658 3742 -704Q3815 -750 3899 -785Q4065 -854 4178 -854Q4289 -854 4315 -806Q4323 -789 4323 -768V-761Q4323 -708 4300 -678Q4278 -648 4230 -624Q4181 -600 4152 -600Q4124 -600 4116 -604Q4109 -608 4104 -614Q4099 -621 4092 -624Q4084 -627 4084 -639Q4084 -651 4094 -664Q4104 -676 4108 -690Q4042 -687 3970 -660Q3898 -632 3846 -598Q3795 -564 3761 -533Q3727 -502 3727 -488Q3727 -473 3773 -464Q3980 -423 4045 -393Q4110 -363 4135 -325Q4160 -287 4160 -256Q4160 -192 4109 -135Q4058 -78 3983 -42Q3822 37 3702 37Q3583 37 3538 0Q3492 -36 3492 -86Q3492 -136 3518 -178Q3543 -221 3583 -221Q3623 -221 3623 -200Z"/>
+    </g>
+    <g transform="translate(65 262)" font-size="30" font-weight="bold">
+      <path d="M2-21l12 11L2 1" stroke="#ff8851" stroke-width="5" fill="none"/>
+      <g transform="translate(34 0)">
+        <g clip-path="url(#typing)">
+          <text class="first" textLength="288" lengthAdjust="spacingAndGlyphs">Building agents.</text>
+          <text class="second" textLength="288" lengthAdjust="spacingAndGlyphs">Editing with AI.</text>
+        </g>
+        <path class="cursor" d="M4-25v29" stroke="#ff8b53" stroke-width="4"/>
+      </g>
+    </g>
+
+    <path d="M28 55V27h28m968 0h28v28M28 254v28h28m968 0h28v-28" fill="none" stroke="#fff6dd" stroke-width="2" opacity=".67"/>
+    <path d="M0 305h1080" stroke="#38505c"/>
+    <text x="24" y="333" font-size="20" font-weight="bold" style="fill:#ff8b53">V1</text>
+    <rect x="63" y="314" width="902" height="10" fill="url(#ticks)"/>
+    <path d="M63 328h206v5H63zm210 0h243v5H273zm452 0h240v5H725z" fill="#477f83"/>
+    <path d="M520 328h201v5H520z" fill="#e49056"/>
+    <path class="head" d="M57 310h12v6l-5 4v18h-2v-18l-5-4z" fill="#ff633e"/>
+    <path d="M989 323v6m7-9v12m7-17v22m7-18v14m7-11v8m7-13v18m7-14v10m7-8v6m7-10v14" stroke="#ff9a61" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

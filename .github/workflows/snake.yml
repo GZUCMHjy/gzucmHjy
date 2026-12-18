@@ -1,0 +1,37 @@
+name: Refresh contribution snake
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 0 * * *' # 每天北京时间 08:17
+  push:
+    branches: [master]
+    paths: [.github/workflows/snake.yml]
+
+permissions:
+  contents: write
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Draw the public contribution calendar
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/snake.svg?color_snake=#ff693d&color_dots=#8298ac33,#77d5bd,#36ae9f,#198a86,#116168
+
+      - name: Save the SVG only when it changes
+        run: |
+          grep -q '</svg>' assets/snake.svg
+          sed -i 's|</style>|@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>|' assets/snake.svg
+          git add assets/snake.svg
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore: refresh contribution snake'
+          git push

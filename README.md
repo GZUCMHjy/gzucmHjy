@@ -1,61 +1,30 @@
-##  &nbsp; 我是Louis :fire:
-- :zap: 双一流 25届毕业生 Java开发 or 全栈？
-- :rainbow: 个人博客：[`louis的个人博客`](https://blog.csdn.net/weixin_63549044) 
-- ⭐️ 项目集：[`岐伯曰助手`](https://github.com/GZUCMHjy/XiaoQi/) [`编医智汇`](https://github.com/GZUCMHjy/louisoj-frontend) [`高校智慧调度危化品管理平台(兼安卓)`](https://github.com/GZUCMHjy/hcms-backend)
-- 🎧 我喜欢的音乐有：[`整点薯条`](https://music.163.com/song?id=2095012826&userid=5049205610) [`Solider`](https://music.163.com/song?id=27969800&userid=5049205610) [`多远都要在一起`](https://music.163.com/song?id=30612793&userid=5049205610)
-- 🏀⚽🏓 我擅长的运动：`篮球` `足球` `乒乓球` <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Fish.png" alt="Fish" width="25" height="25" align="absmiddle" />
+![Louis · 珠江落日下的剪辑时间线，写 Agent，也用 AI 剪片](./assets/intro.svg)
 
-<div align="center">
-  
-  <!-- dynamic typing effect 动态打字效果 -->
-  <div align="center">
-    <a href="https://gzucmhjy.github.io/">
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=840&lines=System.out.print('Welcome to Louis's github')&center=true&size=20" alt="Typing SVG" />
-    </a>
-  </div>
-</div>
-<div align="center" >
-<!--  skill badge 技能徽章 -->
-💪 技术栈
+# 你好，我是 Louis 👋
 
-<!-- ![React Badge](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=000&style=flat) -->
-<!-- ![Python Badge](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff&style=flat) -->
-<!-- ![Shell Badge](https://img.shields.io/badge/Shell-41CD52?logo=shell&logoColor=fff&style=flat) -->
-![My Skills](https://skillicons.dev/icons?i=html,bootstrap,javascript,ts,vue,react,redux,nodejs,nestjs,pinia,nuxtjs,nextjs,d3) </br>
-![My Skills](https://skillicons.dev/icons?i=java,maven,spring,mysql,redis,rabbitmq,nginx,kafka,docker,k8s,jenkins,elasticsearch,git) </br>
-![My Skills](https://skillicons.dev/icons?i=python,django,flask,anaconda,fastapi,php,laravel,lua,electron,express,webpack,vercel,vite) </br>
+我是一名中级开发工程师，从 **Java 后端** 写到 **Agent 应用**。加入 [OpenFilm](https://github.com/openfilm/openfilm) 后，又迷上了 AI 剪辑。
 
-🧰 常用的工具
-<!-- ![PyCharm Badge](https://img.shields.io/badge/Visual%20Studio-5C2D91?logo=pycharm&logoColor=fff&style=flat) -->
+我想做个 **AI 时代探索官**。最近在琢磨，剪片时哪些活可以交给 Agent，哪些还得自己来？
 
-![Linux Badge](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=000&style=flat)
-![Windows Badge](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=fff&style=flat)
-![IDEA Badge](https://img.shields.io/badge/IDEA-007ACC?logo=idea&logoColor=fff&style=flat)
-![WebStorm Badge](https://img.shields.io/badge/WebStorm-31A8FF?logo=webstorm&logoColor=fff&style=flat)
-![GitHub Badge](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=fff&style=flat)
-![Terminal Badge](https://img.shields.io/badge/Terminal-181717?logo=terminal&logoColor=fff&style=flat)
-![PostMan Badge](https://img.shields.io/badge/PostMan-oriange?logo=postman&logoColor=fff&style=flat)
-<img src="https://skillicons.dev/icons?i=java,redis,vue,spring,ts,mysql,idea,webstorm,git,apple,github,postman" /><br>
-<!-- programming tool icon 编程工具图标
-<img src="https://skillicons.dev/icons?i=ai,c,cpp,cs,python,java,chatgpt,mongodb,idea,git,elasticsearch,rabbitMq,xxl-job" /><br>
- -->
-<!--
-<img src="https://techstack-generator.vercel.app/kubernetes-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
-<img src="https://techstack-generator.vercel.app/js-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
-<img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
-<img src="https://techstack-generator.vercel.app/webpack-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 0px; margin-bottom: 0px;" />
-<img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" /> 
-<img src="https://techstack-generator.vercel.app/redux-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 0px; margin-bottom: 0px;" />
-<img src="https://techstack-generator.vercel.app/java-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 0px; margin-bottom: 0px;" />
-<img src="https://techstack-generator.vercel.app/eslint-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 0px; margin-bottom: 0px;" />
-<img src="https://techstack-generator.vercel.app/aws-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
-<img src="https://techstack-generator.vercel.app/nginx-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" /><br>
--->
+## 🛠️ 我修过的 Bug 和做过的工具
 
-</div>
+- **[OpenFilm · 预览后项目无法改名](https://github.com/openfilm/openfilm/pull/70)**<br>
+  在 Windows 上来回拖动进度条，项目有时就改不了名了。我发现已取消的预览请求还占着文件，于是用 `pipeline` 关闭文件流，并补了回归测试。
+- **[OpenMAIC · 关闭思考模式后报 400](https://github.com/THU-MAIC/OpenMAIC/pull/1035)**<br>
+  SiliconFlow 不接受 `thinking_budget: 0`。我让客户端在预算为零时省略这个参数。
+- **[文序 · 只改 Word 格式，保留原文](https://github.com/GZUCMHjy/wenxu-docx)**<br>
+  一个本地排版工具。选中一段文字或表格中的一列，调整格式，逐页对照后再另存。
 
+高校危化品管理平台（[后端](https://github.com/GZUCMHjy/hcms-backend) / [安卓](https://github.com/GZUCMHjy/hcms_android)） · [编医智汇](https://github.com/GZUCMHjy/louisoj-frontend)
 
+## 🎬 正在探索
 
-## 今年汇总 ✨
-![XR's GitHub Stats](https://github-readme-stats.vercel.app/api?username=GZUCMHjy&show_icons=true&count_private=true&hide=prs&theme=highcontrast)
+我在学怎么写 **Agent Skills**，也在试不同的 **Agent 框架**。想拿一段长录屏练手，让 Agent 找出关键操作、标好时间点，我来决定在哪一帧切镜头。
 
+![常用工具，包括 Java、Spring Boot、Python、TypeScript、Vue、Docker、Git 和 OpenFilm](./assets/tools.svg)
+
+合上电脑，球场见。🏀 ⚽ 🏓
+
+[读我的技术博客](https://blog.csdn.net/weixin_63549044) · [和我聊聊 Agent 或 AI 剪辑](https://github.com/GZUCMHjy/gzucmHjy/issues)
+
+![小蛇沿着我过去一年的 GitHub 贡献记录前进](./assets/snake.svg)
