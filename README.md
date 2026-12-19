@@ -2,24 +2,31 @@
 
 # 你好，我是 Louis 👋
 
-我是一名中级开发工程师，从 **Java 后端** 写到 **Agent 应用**。加入 [OpenFilm](https://github.com/openfilm/openfilm) 后，又迷上了 AI 剪辑。
+我是一名中级开发工程师，做过 **Java 后端**，现在专注于 **Agent 应用开发**。
 
-我想做个 **AI 时代探索官**。最近在琢磨，剪片时哪些活可以交给 Agent，哪些还得自己来？
+我想做个 **AI 时代探索官**。最近加入了 [OpenFilm](https://github.com/openfilm)，也迷上了用 AI 剪片。🎬
 
-## 🛠️ 我修过的 Bug 和做过的工具
+## 📌 置顶项目
 
-- **[OpenFilm · 预览后项目无法改名](https://github.com/openfilm/openfilm/pull/70)**<br>
-  在 Windows 上来回拖动进度条，项目有时就改不了名了。我发现已取消的预览请求还占着文件，于是用 `pipeline` 关闭文件流，并补了回归测试。
-- **[OpenMAIC · 关闭思考模式后报 400](https://github.com/THU-MAIC/OpenMAIC/pull/1035)**<br>
-  SiliconFlow 不接受 `thinking_budget: 0`。我让客户端在预算为零时省略这个参数。
-- **[文序 · 只改 Word 格式，保留原文](https://github.com/GZUCMHjy/wenxu-docx)**<br>
-  一个本地排版工具。选中一段文字或表格中的一列，调整格式，逐页对照后再另存。
+### 校园危险品管理系统
 
-高校危化品管理平台（[后端](https://github.com/GZUCMHjy/hcms-backend) / [安卓](https://github.com/GZUCMHjy/hcms_android)） · [编医智汇](https://github.com/GZUCMHjy/louisoj-frontend)
+这是我为高校实验室做的一套危化品管理系统。
 
-## 🎬 正在探索
+- [**Java 后端**](https://github.com/GZUCMHjy/hcms-backend) 处理采购申请、入库登记和明细查询。
+- [**Android 客户端**](https://github.com/GZUCMHjy/hcms_android) 支持手机扫码，确认电脑端登录。
 
-我在学怎么写 **Agent Skills**，也在试不同的 **Agent 框架**。想拿一段长录屏练手，让 Agent 找出关键操作、标好时间点，我来决定在哪一帧切镜头。
+### 工具与开源
+
+- [**文序**](https://github.com/GZUCMHjy/wenxu-docx) 是我写的 Word 排版工具，能在本地调整选中内容的格式，保留原文。
+- [**Ech0**](https://github.com/GZUCMHjy/Ech0) 是我 Fork 的自托管平台，适合随手记录和分享想法。
+
+开源 Agent 应用 PR 贡献 · [OpenFilm](https://github.com/openfilm/openfilm/pull/70) / [OpenMAIC](https://github.com/THU-MAIC/OpenMAIC/pull/1035)
+
+## 🔭 正在探索
+
+我持续关注 **Agent 前沿资讯**，从新论文、开源项目和框架更新里找值得动手试的想法。
+
+我也一直在学 **Agent Skills** 和 **Agent 框架**。最近尤其好奇，Agent 怎么选对工具？任务一长，它又怎么记住关键信息？
 
 ![常用工具，包括 Java、Spring Boot、Python、TypeScript、Vue、Docker、Git 和 OpenFilm](./assets/tools.svg)
 

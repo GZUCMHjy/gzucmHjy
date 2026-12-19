@@ -1,6 +1,6 @@
 # 这张主页怎么维护
 
-主页的入口是 [README.md](../README.md)。开头介绍我在做什么，接着放已合并的 PR 和自己的项目，最后记录正在学的技能。
+主页的入口是 [README.md](../README.md)。开头介绍我在做什么，接着展示置顶项目和开源贡献，最后记录正在关注和学习的 Agent 技术。
 
 ## 从本地发布
 
@@ -8,7 +8,7 @@
 
 ```powershell
 git status --short --branch
-git add README.md assets/intro.svg assets/tools.svg assets/snake.svg .github/PROFILE.md .github/workflows/snake.yml
+git add README.md assets/intro.svg assets/openfilm.svg assets/tools.svg assets/snake.svg .github/PROFILE.md .github/workflows/snake.yml
 git diff --cached --check
 git diff --cached --stat
 git commit -m "Refresh Louis's profile with OpenFilm work and animated SVGs"
@@ -58,3 +58,4 @@ git push origin master
 - [Bonnie 的贡献蛇工作流](https://github.com/DingBangBang/DingBangBang/blob/main/.github/workflows/snake.yml) 把图片放到独立的 `output` 分支。这里随 `master` 保存一张图，本地预览和第一次上线都能显示。代价是有变化时会在 `master` 多一条机器人提交。
 - [GitHub 官方手动运行指南](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/manually-run-a-workflow) · [定时规则](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule) · [工作流令牌与权限](https://docs.github.com/en/actions/tutorials/authenticate-with-github_token) · [贡献蛇参数](https://github.com/Platane/snk#usage)
 - 片头署名使用 [Yellowtail](https://fonts.google.com/specimen/Yellowtail) 字形，工具栏部分图标来自 [Simple Icons](https://github.com/simple-icons/simple-icons)。
+- [OpenFilm 图标原件](../assets/openfilm.svg) 下载自 [OpenFilm 官网](https://openfilm.dev/logo.svg?v=2)。图形内嵌在工具栏中，换图时要同步更新两处。

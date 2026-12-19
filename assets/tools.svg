@@ -3,7 +3,7 @@
   <style>
     text { font: 600 23px -apple-system, "Segoe UI", sans-serif; fill: #ebf5f6 }
     @media (prefers-reduced-motion: no-preference) {
-      .track { animation: roll 40s linear infinite }
+      .track { animation: roll 40s linear 2s infinite }
     }
     @media (max-width: 540px) and (prefers-reduced-motion: no-preference) {
       .zoom { transform: translateY(-22px) scale(1.5) }
@@ -16,14 +16,15 @@
   </style>
   <defs>
     <linearGradient id="veil">
-      <stop stop-color="#091f2d"/><stop offset=".06" stop-color="#091f2d" stop-opacity="0"/>
+      <stop stop-color="#091f2d"/><stop offset=".023" stop-color="#091f2d" stop-opacity="0"/>
       <stop offset=".94" stop-color="#091f2d" stop-opacity="0"/><stop offset="1" stop-color="#091f2d"/>
     </linearGradient>
     <clipPath id="frame"><rect width="1080" height="88" rx="14"/></clipPath>
-    <!-- Brand marks from Simple Icons (CC0). Coffee cup and clapperboard drawn for this profile. -->
+    <!-- OpenFilm from https://openfilm.dev/logo.svg?v=2, embedded for GitHub. Other brand marks from Simple Icons (CC0). -->
     <g id="tools">
       <g transform="translate(0 0)">
-        <g transform="translate(0 26) scale(1.5)" fill="#ff9865"><path d="M1 6l20-5 1 4L2 10zm1 5h20v11H2zM10 13v7l6-3.5Z" fill-rule="evenodd"/><path d="M5 5l3 4m3-6 3 4m3-5 3 4" stroke="#091f2d" stroke-width="2"/></g>
+        <rect x="-2" y="24" width="40" height="40" rx="9" fill="#fff"/>
+        <svg x="1" y="27" width="34" height="34" xmlns="http://www.w3.org/2000/svg" viewBox="8 6 84 92" role="img" aria-label="OpenFilm"><title>OpenFilm</title><mask id="gap" maskUnits="userSpaceOnUse" x="0" y="0" width="100" height="100"><rect width="100" height="100" fill="#fff"/><path d="M17 12H37Q40 12 40 15V27Q40 29 38.5 30.5L31 37V88Q31 92 27 92Q23 92 23 88V37L15.5 30.5Q14 29 14 27V15Q14 12 17 12Z" stroke="#000" stroke-width="7" stroke-linejoin="round"/></mask><g fill="#111111" mask="url(#gap)"><rect x="22" y="12" width="64" height="20" rx="5"/><rect x="25" y="44" width="47" height="19" rx="5"/></g><path fill="#111111" d="M17 12H37Q40 12 40 15V27Q40 29 38.5 30.5L31 37V88Q31 92 27 92Q23 92 23 88V37L15.5 30.5Q14 29 14 27V15Q14 12 17 12Z"/></svg>
         <text x="48" y="52">OpenFilm</text>
       </g>
       <g transform="translate(185 0)">
